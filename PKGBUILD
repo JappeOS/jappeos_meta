@@ -184,6 +184,7 @@ package_jappeos_meta_base_gui() {
         'jappeos_media_player'
         'jappeos_software_center'
         'jappeos_terminal'
+        'jappeos_settings'
         'jappeos_wallpapers'
         'libglvnd'
         'noto-fonts'
