@@ -5,8 +5,8 @@ pkgname=(
     'jappeos_meta_base_gui'
 )
 
-pkgver=1.0
-pkgrel=3
+pkgver=1.0.0
+pkgrel=4
 pkgdesc="JappeOS metapackages"
 arch=('any')
 url="https://github.com/JappeOS/$pkgbase"
@@ -50,6 +50,7 @@ package_jappeos_meta_base() {
         'intel-ucode'
         'iw'
         'jappeos_core'
+        'jappeos_system_config'
         'jappeos_notification_manager'
         'jappeos_system_notification_agent'
         'jfsutils'
@@ -146,6 +147,7 @@ package_jappeos_meta_base_live() {
         'fsarchiver'
         'gpart'
         'grml-zsh-config'
+        'jappeos_system_config_live'
         'jappeos_installer'
         'livecd-sounds'
         'memtest86+'
