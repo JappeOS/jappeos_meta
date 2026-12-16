@@ -6,7 +6,7 @@ pkgname=(
 )
 
 pkgver=1.0.0
-pkgrel=4
+pkgrel=5
 pkgdesc="JappeOS metapackages"
 arch=('any')
 url="https://github.com/JappeOS/$pkgbase"
@@ -147,7 +147,8 @@ package_jappeos_meta_base_live() {
         'fsarchiver'
         'gpart'
         'grml-zsh-config'
-        'jappeos_system_config_live'
+        'jappeos_core>=2.9.8'
+        'jappeos_system_config_live>=1.0.0-2'
         'jappeos_installer'
         'livecd-sounds'
         'memtest86+'
