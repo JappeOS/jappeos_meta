@@ -6,7 +6,7 @@ pkgname=(
 )
 
 pkgver=1.0.0
-pkgrel=5
+pkgrel=6
 pkgdesc="JappeOS metapackages"
 arch=('any')
 url="https://github.com/JappeOS/$pkgbase"
@@ -189,6 +189,7 @@ package_jappeos_meta_base_gui() {
         'jappeos_terminal'
         'jappeos_settings'
         'jappeos_wallpapers'
+        'jappeos_themes'
         'libglvnd'
         'noto-fonts'
         'noto-fonts-cjk'
