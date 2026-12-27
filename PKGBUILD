@@ -6,7 +6,7 @@ pkgname=(
 )
 
 pkgver=1.0.0
-pkgrel=6
+pkgrel=7
 pkgdesc="JappeOS metapackages"
 arch=('any')
 url="https://github.com/JappeOS/$pkgbase"
@@ -184,6 +184,7 @@ package_jappeos_meta_base_gui() {
         'gtk3'
         'jappeos_desktop'
         'jappeos_greeter'
+        'jappeos_authentication_agent'
         'jappeos_media_player'
         'jappeos_software_center'
         'jappeos_terminal'
